@@ -3,8 +3,8 @@
 Data Science student at LSE, interested in machine learning, data engineering and financial statistics.
 
 ### Featured projects
+- **[RAZE Poker](https://github.com/ees4ykg/raze-poker)** (ongoing): Study of playing styles and risk-taking in online poker, clustering player styles from betting statistics and comparing decision-theory and machine-learning models for predicting all-in decisions
 - **[NeuralKnight-Chess](https://github.com/ees4ykg/NeuralKnight-Chess)**: CNN chess engine trained in PyTorch, with synthetic endgame positions generated using Stockfish
-- **[HospitalDB](https://github.com/ees4ykg/hospitaldb)**: MongoDB clinical records database with an ETL pipeline and analytical aggregation pipelines
 
 ### Experience
 - ML Research Intern @ LSE: certified robustness of neural networks
